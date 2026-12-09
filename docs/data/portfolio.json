@@ -4,21 +4,21 @@
  "positions": {},
  "last_check_month": null,
  "inception_date": null,
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "target_top": [
   {
    "code": "2383",
    "name": "台光電子材料",
    "rank": 1,
    "n_etfs": 4,
-   "sum_active": 23.8056
+   "sum_active": 23.6766
   },
   {
    "code": "3037",
    "name": "欣興電子",
    "rank": 2,
    "n_etfs": 4,
-   "sum_active": 15.8172
+   "sum_active": 15.1652
   },
   {
    "code": "2330",
@@ -28,18 +28,18 @@
    "sum_active": 0.0
   },
   {
-   "code": "2059",
-   "name": "川湖科技",
-   "rank": 4,
-   "n_etfs": 3,
-   "sum_active": 11.0578
-  },
-  {
    "code": "2454",
    "name": "聯發科技",
+   "rank": 4,
+   "n_etfs": 3,
+   "sum_active": 10.0279
+  },
+  {
+   "code": "3711",
+   "name": "日月光投資控股",
    "rank": 5,
    "n_etfs": 3,
-   "sum_active": 9.7103
+   "sum_active": 8.0658
   }
  ]
 }
