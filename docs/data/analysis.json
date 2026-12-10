@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-09 08:57",
- "trade_date": "2026-12-08",
+ "as_of": "2026-12-10 13:13",
+ "trade_date": "2026-12-09",
  "coverage": {
   "total": 13,
   "parsed": 4,
@@ -28,7 +28,13 @@
     "name": "主動復華未來50",
     "issuer": "復華投信",
     "status": "ok",
-    "data_date": "2026-12-08"
+    "data_date": "2026-12-09"
+   },
+   "00987A": {
+    "name": "主動台新臺灣優勢成長",
+    "issuer": "台新投信",
+    "status": "stale",
+    "data_date": "2025-12-30"
    }
   }
  },
@@ -37,591 +43,575 @@
    "code": "2383",
    "name": "台光電子材料",
    "n_etfs": 4,
-   "sum_active": 23.6766,
-   "sum_weight": 28.145,
+   "sum_active": 23.6316,
+   "sum_weight": 28.064,
    "funds": [
     {
      "etf": "00980A",
-     "w": 5.99,
-     "aw": 4.8729
+     "w": 5.95,
+     "aw": 4.8419
     },
     {
      "etf": "00985A",
-     "w": 3.74,
-     "aw": 2.6229
+     "w": 3.72,
+     "aw": 2.6119
     },
     {
      "etf": "00981A",
-     "w": 8.27,
-     "aw": 7.1529
+     "w": 8.26,
+     "aw": 7.1519
     },
     {
      "etf": "00991A",
-     "w": 10.145,
-     "aw": 9.0279
+     "w": 10.134,
+     "aw": 9.0259
     }
    ],
    "rank": 1,
-   "mkt_weight": 1.1171
+   "mkt_weight": 1.1081
   },
   {
    "code": "3037",
    "name": "欣興電子",
    "n_etfs": 4,
-   "sum_active": 15.1652,
-   "sum_weight": 18.652,
+   "sum_active": 15.237,
+   "sum_weight": 18.717,
    "funds": [
     {
      "etf": "00980A",
      "w": 3.17,
-     "aw": 2.2983
+     "aw": 2.3
     },
     {
      "etf": "00985A",
      "w": 3.18,
-     "aw": 2.3083
+     "aw": 2.31
     },
     {
      "etf": "00981A",
-     "w": 5.4,
-     "aw": 4.5283
+     "w": 5.43,
+     "aw": 4.56
     },
     {
      "etf": "00991A",
-     "w": 6.902,
-     "aw": 6.0303
+     "w": 6.937,
+     "aw": 6.067
     }
    ],
    "rank": 2,
-   "mkt_weight": 0.8717
+   "mkt_weight": 0.87
   },
   {
    "code": "2330",
    "name": "台灣積體電路製造",
    "n_etfs": 4,
    "sum_active": 0.0,
-   "sum_weight": 53.967,
+   "sum_weight": 54.428,
    "funds": [
     {
      "etf": "00980A",
-     "w": 10.37,
-     "aw": -32.8965
+     "w": 10.41,
+     "aw": -33.0182
     },
     {
      "etf": "00985A",
-     "w": 12.14,
-     "aw": -31.1265
+     "w": 12.22,
+     "aw": -31.2082
     },
     {
      "etf": "00981A",
-     "w": 16.48,
-     "aw": -26.7865
+     "w": 16.66,
+     "aw": -26.7682
     },
     {
      "etf": "00991A",
-     "w": 14.977,
-     "aw": -28.2895
+     "w": 15.138,
+     "aw": -28.2902
     }
    ],
    "rank": 3,
-   "mkt_weight": 43.2665
+   "mkt_weight": 43.4282
   },
   {
    "code": "2454",
    "name": "聯發科技",
    "n_etfs": 3,
-   "sum_active": 10.0279,
-   "sum_weight": 24.265,
+   "sum_active": 8.9828,
+   "sum_weight": 22.694,
    "funds": [
     {
      "etf": "00980A",
-     "w": 6.47,
-     "aw": 1.7243
+     "w": 6.23,
+     "aw": 1.6596
     },
     {
      "etf": "00981A",
-     "w": 9.5,
-     "aw": 4.7543
+     "w": 8.42,
+     "aw": 3.8496
     },
     {
      "etf": "00991A",
-     "w": 8.295,
-     "aw": 3.5493
+     "w": 8.044,
+     "aw": 3.4736
     }
    ],
    "rank": 4,
-   "mkt_weight": 4.7457
+   "mkt_weight": 4.5704
   },
   {
    "code": "3711",
    "name": "日月光投資控股",
    "n_etfs": 3,
-   "sum_active": 8.0658,
-   "sum_weight": 13.74,
+   "sum_active": 8.0408,
+   "sum_weight": 13.646,
    "funds": [
     {
      "etf": "00985A",
-     "w": 3.55,
-     "aw": 1.6586
+     "w": 3.52,
+     "aw": 1.6516
     },
     {
      "etf": "00981A",
-     "w": 5.65,
-     "aw": 3.7586
+     "w": 5.61,
+     "aw": 3.7416
     },
     {
      "etf": "00991A",
-     "w": 4.54,
-     "aw": 2.6486
+     "w": 4.516,
+     "aw": 2.6476
     }
    ],
    "rank": 5,
-   "mkt_weight": 1.8914
+   "mkt_weight": 1.8684
   },
   {
    "code": "3017",
    "name": "奇鋐",
    "n_etfs": 2,
-   "sum_active": 14.398,
-   "sum_weight": 16.014,
+   "sum_active": 14.2418,
+   "sum_weight": 15.828,
    "funds": [
     {
      "etf": "00981A",
-     "w": 7.74,
-     "aw": 6.932
+     "w": 7.65,
+     "aw": 6.8569
     },
     {
      "etf": "00991A",
-     "w": 8.274,
-     "aw": 7.466
+     "w": 8.178,
+     "aw": 7.3849
     }
    ],
    "rank": 6,
-   "mkt_weight": 0.808
+   "mkt_weight": 0.7931
   },
   {
    "code": "2059",
    "name": "川湖科技",
    "n_etfs": 2,
-   "sum_active": 8.9008,
-   "sum_weight": 9.878,
+   "sum_active": 8.812,
+   "sum_weight": 9.774,
    "funds": [
     {
      "etf": "00980A",
-     "w": 3.55,
-     "aw": 3.0614
+     "w": 3.5,
+     "aw": 3.019
     },
     {
      "etf": "00991A",
-     "w": 6.328,
-     "aw": 5.8394
+     "w": 6.274,
+     "aw": 5.793
     }
    ],
    "rank": 7,
-   "mkt_weight": 0.4886
+   "mkt_weight": 0.481
   },
   {
    "code": "1303",
    "name": "南亞塑膠工業",
    "n_etfs": 2,
-   "sum_active": 7.6358,
-   "sum_weight": 10.537,
+   "sum_active": 7.9254,
+   "sum_weight": 10.92,
    "funds": [
     {
      "etf": "00980A",
-     "w": 4.38,
-     "aw": 2.9294
+     "w": 4.52,
+     "aw": 3.0227
     },
     {
      "etf": "00991A",
-     "w": 6.157,
-     "aw": 4.7064
+     "w": 6.4,
+     "aw": 4.9027
     }
    ],
    "rank": 8,
-   "mkt_weight": 1.4506
+   "mkt_weight": 1.4973
+  },
+  {
+   "code": "2345",
+   "name": "智邦科技",
+   "n_etfs": 2,
+   "sum_active": 6.8684,
+   "sum_weight": 8.34,
+   "funds": [
+    {
+     "etf": "00985A",
+     "w": 2.95,
+     "aw": 2.2142
+    },
+    {
+     "etf": "00981A",
+     "w": 5.39,
+     "aw": 4.6542
+    }
+   ],
+   "rank": 9,
+   "mkt_weight": 0.7358
   },
   {
    "code": "3653",
    "name": "健策精密工業",
    "n_etfs": 2,
-   "sum_active": 6.8346,
-   "sum_weight": 7.96,
+   "sum_active": 6.581,
+   "sum_weight": 7.66,
    "funds": [
     {
      "etf": "00980A",
-     "w": 3.03,
-     "aw": 2.4673
+     "w": 2.9,
+     "aw": 2.3605
     },
     {
      "etf": "00981A",
-     "w": 4.93,
-     "aw": 4.3673
+     "w": 4.76,
+     "aw": 4.2205
     }
    ],
-   "rank": 9,
-   "mkt_weight": 0.5627
+   "rank": 10,
+   "mkt_weight": 0.5395
   },
   {
    "code": "3189",
    "name": "景碩",
    "n_etfs": 2,
-   "sum_active": 5.1622,
-   "sum_weight": 5.575,
+   "sum_active": 5.069,
+   "sum_weight": 5.471,
    "funds": [
     {
      "etf": "00981A",
-     "w": 1.18,
-     "aw": 0.9736
+     "w": 1.16,
+     "aw": 0.959
     },
     {
      "etf": "00991A",
-     "w": 4.395,
-     "aw": 4.1886
+     "w": 4.311,
+     "aw": 4.11
     }
    ],
-   "rank": 10,
-   "mkt_weight": 0.2064
+   "rank": 11,
+   "mkt_weight": 0.201
   },
   {
    "code": "2303",
    "name": "聯華電子",
    "n_etfs": 2,
-   "sum_active": 3.9494,
-   "sum_weight": 5.7,
+   "sum_active": 3.9022,
+   "sum_weight": 5.62,
    "funds": [
     {
      "etf": "00985A",
-     "w": 3.65,
-     "aw": 2.7747
+     "w": 3.59,
+     "aw": 2.7311
     },
     {
      "etf": "00981A",
-     "w": 2.05,
-     "aw": 1.1747
-    }
-   ],
-   "rank": 11,
-   "mkt_weight": 0.8753
-  },
-  {
-   "code": "6669",
-   "name": "緯穎科技服務",
-   "n_etfs": 2,
-   "sum_active": 2.4292,
-   "sum_weight": 3.75,
-   "funds": [
-    {
-     "etf": "00985A",
-     "w": 2.84,
-     "aw": 2.1796
-    },
-    {
-     "etf": "00981A",
-     "w": 0.91,
-     "aw": 0.2496
+     "w": 2.03,
+     "aw": 1.1711
     }
    ],
    "rank": 12,
-   "mkt_weight": 0.6604
+   "mkt_weight": 0.8589
   },
   {
    "code": "2308",
    "name": "台達電子工業",
    "n_etfs": 2,
-   "sum_active": 1.7754,
-   "sum_weight": 6.15,
+   "sum_active": 1.752,
+   "sum_weight": 6.02,
    "funds": [
     {
      "etf": "00980A",
-     "w": 2.81,
-     "aw": 0.6227
+     "w": 2.74,
+     "aw": 0.606
     },
     {
      "etf": "00981A",
-     "w": 3.34,
-     "aw": 1.1527
+     "w": 3.28,
+     "aw": 1.146
     }
    ],
    "rank": 13,
-   "mkt_weight": 2.1873
+   "mkt_weight": 2.134
   },
   {
    "code": "2317",
    "name": "鴻海精密工業",
    "n_etfs": 2,
-   "sum_active": 0.5675,
+   "sum_active": 0.5639,
    "sum_weight": 3.35,
    "funds": [
     {
      "etf": "00980A",
      "w": 2.96,
-     "aw": 0.5675
+     "aw": 0.5639
     },
     {
      "etf": "00981A",
      "w": 0.39,
-     "aw": -2.0025
+     "aw": -2.0061
     }
    ],
    "rank": 14,
-   "mkt_weight": 2.3925
+   "mkt_weight": 2.3961
   },
   {
    "code": "6223",
    "name": "旺矽",
    "n_etfs": 1,
-   "sum_active": 4.55,
-   "sum_weight": 4.55,
+   "sum_active": 4.39,
+   "sum_weight": 4.39,
    "funds": [
     {
      "etf": "00981A",
-     "w": 4.55,
-     "aw": 4.55
+     "w": 4.39,
+     "aw": 4.39
     }
    ],
    "rank": 15,
    "mkt_weight": 0.0
   },
   {
-   "code": "2345",
-   "name": "智邦",
-   "n_etfs": 1,
-   "sum_active": 3.9963,
-   "sum_weight": 4.66,
-   "funds": [
-    {
-     "etf": "00981A",
-     "w": 4.66,
-     "aw": 3.9963
-    }
-   ],
-   "rank": 16,
-   "mkt_weight": 0.6637
-  },
-  {
    "code": "8046",
    "name": "南亞電路",
    "n_etfs": 1,
-   "sum_active": 3.8604,
-   "sum_weight": 4.196,
+   "sum_active": 3.8397,
+   "sum_weight": 4.171,
    "funds": [
     {
      "etf": "00991A",
-     "w": 4.196,
-     "aw": 3.8604
+     "w": 4.171,
+     "aw": 3.8397
     }
    ],
-   "rank": 17,
-   "mkt_weight": 0.3356
+   "rank": 16,
+   "mkt_weight": 0.3313
   },
   {
    "code": "6213",
    "name": "聯茂電子",
    "n_etfs": 1,
-   "sum_active": 3.0736,
-   "sum_weight": 3.22,
+   "sum_active": 3.1595,
+   "sum_weight": 3.31,
    "funds": [
     {
      "etf": "00980A",
-     "w": 3.22,
-     "aw": 3.0736
+     "w": 3.31,
+     "aw": 3.1595
     }
    ],
-   "rank": 18,
-   "mkt_weight": 0.1464
-  },
-  {
-   "code": "6531",
-   "name": "愛普科技",
-   "n_etfs": 1,
-   "sum_active": 2.9499,
-   "sum_weight": 3.02,
-   "funds": [
-    {
-     "etf": "00985A",
-     "w": 3.02,
-     "aw": 2.9499
-    }
-   ],
-   "rank": 19,
-   "mkt_weight": 0.0701
-  },
-  {
-   "code": "3036",
-   "name": "文曄科技",
-   "n_etfs": 1,
-   "sum_active": 2.9381,
-   "sum_weight": 3.11,
-   "funds": [
-    {
-     "etf": "00985A",
-     "w": 3.11,
-     "aw": 2.9381
-    }
-   ],
-   "rank": 20,
-   "mkt_weight": 0.1719
+   "rank": 17,
+   "mkt_weight": 0.1505
   },
   {
    "code": "6442",
    "name": "光紅建聖",
    "n_etfs": 1,
-   "sum_active": 2.8865,
+   "sum_active": 2.9453,
+   "sum_weight": 3.01,
+   "funds": [
+    {
+     "etf": "00985A",
+     "w": 3.01,
+     "aw": 2.9453
+    }
+   ],
+   "rank": 18,
+   "mkt_weight": 0.0647
+  },
+  {
+   "code": "3036",
+   "name": "文曄科技",
+   "n_etfs": 1,
+   "sum_active": 2.9098,
+   "sum_weight": 3.08,
+   "funds": [
+    {
+     "etf": "00985A",
+     "w": 3.08,
+     "aw": 2.9098
+    }
+   ],
+   "rank": 19,
+   "mkt_weight": 0.1702
+  },
+  {
+   "code": "6531",
+   "name": "愛普科技",
+   "n_etfs": 1,
+   "sum_active": 2.8817,
    "sum_weight": 2.95,
    "funds": [
     {
      "etf": "00985A",
      "w": 2.95,
-     "aw": 2.8865
+     "aw": 2.8817
     }
    ],
-   "rank": 21,
-   "mkt_weight": 0.0635
+   "rank": 20,
+   "mkt_weight": 0.0683
   },
   {
    "code": "3081",
    "name": "聯亞光電工業",
    "n_etfs": 1,
-   "sum_active": 2.75,
-   "sum_weight": 2.75,
+   "sum_active": 2.84,
+   "sum_weight": 2.84,
    "funds": [
     {
      "etf": "00985A",
-     "w": 2.75,
-     "aw": 2.75
+     "w": 2.84,
+     "aw": 2.84
     }
    ],
-   "rank": 22,
+   "rank": 21,
    "mkt_weight": 0.0
   },
   {
    "code": "2327",
    "name": "國巨*",
    "n_etfs": 1,
-   "sum_active": 2.6415,
-   "sum_weight": 3.22,
+   "sum_active": 2.6698,
+   "sum_weight": 3.25,
    "funds": [
     {
      "etf": "00981A",
-     "w": 3.22,
-     "aw": 2.6415
+     "w": 3.25,
+     "aw": 2.6698
     }
    ],
-   "rank": 23,
-   "mkt_weight": 0.5785
-  },
-  {
-   "code": "2368",
-   "name": "金像電",
-   "n_etfs": 1,
-   "sum_active": 2.4529,
-   "sum_weight": 2.78,
-   "funds": [
-    {
-     "etf": "00981A",
-     "w": 2.78,
-     "aw": 2.4529
-    }
-   ],
-   "rank": 24,
-   "mkt_weight": 0.3271
-  },
-  {
-   "code": "3665",
-   "name": "貿聯-KY",
-   "n_etfs": 1,
-   "sum_active": 2.2749,
-   "sum_weight": 2.5,
-   "funds": [
-    {
-     "etf": "00981A",
-     "w": 2.5,
-     "aw": 2.2749
-    }
-   ],
-   "rank": 25,
-   "mkt_weight": 0.2251
+   "rank": 22,
+   "mkt_weight": 0.5802
   },
   {
    "code": "3443",
    "name": "創意",
    "n_etfs": 1,
-   "sum_active": 2.2092,
-   "sum_weight": 2.88,
+   "sum_active": 2.4713,
+   "sum_weight": 3.18,
    "funds": [
     {
      "etf": "00981A",
-     "w": 2.88,
-     "aw": 2.2092
+     "w": 3.18,
+     "aw": 2.4713
     }
    ],
-   "rank": 26,
-   "mkt_weight": 0.6708
+   "rank": 23,
+   "mkt_weight": 0.7087
+  },
+  {
+   "code": "2368",
+   "name": "金像電",
+   "n_etfs": 1,
+   "sum_active": 2.3582,
+   "sum_weight": 2.67,
+   "funds": [
+    {
+     "etf": "00981A",
+     "w": 2.67,
+     "aw": 2.3582
+    }
+   ],
+   "rank": 24,
+   "mkt_weight": 0.3118
+  },
+  {
+   "code": "3665",
+   "name": "貿聯-KY",
+   "n_etfs": 1,
+   "sum_active": 2.3222,
+   "sum_weight": 2.55,
+   "funds": [
+    {
+     "etf": "00981A",
+     "w": 2.55,
+     "aw": 2.3222
+    }
+   ],
+   "rank": 25,
+   "mkt_weight": 0.2278
   },
   {
    "code": "6274",
    "name": "台燿",
    "n_etfs": 1,
-   "sum_active": 1.95,
-   "sum_weight": 1.95,
+   "sum_active": 1.86,
+   "sum_weight": 1.86,
    "funds": [
     {
      "etf": "00981A",
-     "w": 1.95,
-     "aw": 1.95
+     "w": 1.86,
+     "aw": 1.86
     }
    ],
-   "rank": 27,
+   "rank": 26,
    "mkt_weight": 0.0
   },
   {
    "code": "6805",
    "name": "富世達",
    "n_etfs": 1,
-   "sum_active": 1.073,
-   "sum_weight": 1.16,
+   "sum_active": 1.0555,
+   "sum_weight": 1.14,
    "funds": [
     {
      "etf": "00981A",
-     "w": 1.16,
-     "aw": 1.073
+     "w": 1.14,
+     "aw": 1.0555
     }
    ],
-   "rank": 28,
-   "mkt_weight": 0.087
+   "rank": 27,
+   "mkt_weight": 0.0845
   },
   {
    "code": "5274",
    "name": "信驊",
    "n_etfs": 1,
-   "sum_active": 0.89,
-   "sum_weight": 0.89,
+   "sum_active": 0.92,
+   "sum_weight": 0.92,
    "funds": [
     {
      "etf": "00981A",
-     "w": 0.89,
-     "aw": 0.89
+     "w": 0.92,
+     "aw": 0.92
     }
    ],
-   "rank": 29,
+   "rank": 28,
    "mkt_weight": 0.0
   },
   {
    "code": "3231",
    "name": "緯創",
    "n_etfs": 1,
-   "sum_active": 0.4428,
-   "sum_weight": 0.87,
+   "sum_active": 0.4387,
+   "sum_weight": 0.86,
    "funds": [
     {
      "etf": "00981A",
-     "w": 0.87,
-     "aw": 0.4428
+     "w": 0.86,
+     "aw": 0.4387
     }
    ],
-   "rank": 30,
-   "mkt_weight": 0.4272
+   "rank": 29,
+   "mkt_weight": 0.4213
   },
   {
    "code": "6510",
@@ -636,40 +626,40 @@
      "aw": 0.43
     }
    ],
-   "rank": 31,
+   "rank": 30,
    "mkt_weight": 0.0
-  },
-  {
-   "code": "2449",
-   "name": "京元電子",
-   "n_etfs": 1,
-   "sum_active": 0.3625,
-   "sum_weight": 0.54,
-   "funds": [
-    {
-     "etf": "00981A",
-     "w": 0.54,
-     "aw": 0.3625
-    }
-   ],
-   "rank": 32,
-   "mkt_weight": 0.1775
   },
   {
    "code": "8996",
    "name": "高力",
    "n_etfs": 1,
-   "sum_active": 0.3616,
-   "sum_weight": 0.45,
+   "sum_active": 0.3798,
+   "sum_weight": 0.47,
    "funds": [
     {
      "etf": "00981A",
-     "w": 0.45,
-     "aw": 0.3616
+     "w": 0.47,
+     "aw": 0.3798
     }
    ],
-   "rank": 33,
-   "mkt_weight": 0.0884
+   "rank": 31,
+   "mkt_weight": 0.0902
+  },
+  {
+   "code": "2449",
+   "name": "京元電子",
+   "n_etfs": 1,
+   "sum_active": 0.371,
+   "sum_weight": 0.55,
+   "funds": [
+    {
+     "etf": "00981A",
+     "w": 0.55,
+     "aw": 0.371
+    }
+   ],
+   "rank": 32,
+   "mkt_weight": 0.179
   },
   {
    "code": "3264",
@@ -684,36 +674,52 @@
      "aw": 0.3
     }
    ],
-   "rank": 34,
+   "rank": 33,
    "mkt_weight": 0.0
   },
   {
    "code": "6271",
    "name": "同欣電",
    "n_etfs": 1,
-   "sum_active": 0.2368,
-   "sum_weight": 0.27,
+   "sum_active": 0.2464,
+   "sum_weight": 0.28,
    "funds": [
     {
      "etf": "00981A",
-     "w": 0.27,
-     "aw": 0.2368
+     "w": 0.28,
+     "aw": 0.2464
+    }
+   ],
+   "rank": 34,
+   "mkt_weight": 0.0336
+  },
+  {
+   "code": "6669",
+   "name": "緯穎",
+   "n_etfs": 1,
+   "sum_active": 0.2249,
+   "sum_weight": 0.91,
+   "funds": [
+    {
+     "etf": "00981A",
+     "w": 0.91,
+     "aw": 0.2249
     }
    ],
    "rank": 35,
-   "mkt_weight": 0.0332
+   "mkt_weight": 0.6851
   },
   {
    "code": "4979",
    "name": "華星光",
    "n_etfs": 1,
-   "sum_active": 0.12,
-   "sum_weight": 0.12,
+   "sum_active": 0.13,
+   "sum_weight": 0.13,
    "funds": [
     {
      "etf": "00981A",
-     "w": 0.12,
-     "aw": 0.12
+     "w": 0.13,
+     "aw": 0.13
     }
    ],
    "rank": 36,
@@ -723,49 +729,49 @@
    "code": "6278",
    "name": "台表科",
    "n_etfs": 1,
-   "sum_active": 0.119,
+   "sum_active": 0.1182,
    "sum_weight": 0.16,
    "funds": [
     {
      "etf": "00981A",
      "w": 0.16,
-     "aw": 0.119
+     "aw": 0.1182
     }
    ],
    "rank": 37,
-   "mkt_weight": 0.041
+   "mkt_weight": 0.0418
   },
   {
    "code": "3533",
    "name": "嘉澤",
    "n_etfs": 1,
-   "sum_active": 0.0851,
+   "sum_active": 0.0853,
    "sum_weight": 0.22,
    "funds": [
     {
      "etf": "00981A",
      "w": 0.22,
-     "aw": 0.0851
+     "aw": 0.0853
     }
    ],
    "rank": 38,
-   "mkt_weight": 0.1349
+   "mkt_weight": 0.1347
   },
   {
    "code": "6191",
    "name": "精成科",
    "n_etfs": 1,
-   "sum_active": 0.0796,
+   "sum_active": 0.0801,
    "sum_weight": 0.11,
    "funds": [
     {
      "etf": "00981A",
      "w": 0.11,
-     "aw": 0.0796
+     "aw": 0.0801
     }
    ],
    "rank": 39,
-   "mkt_weight": 0.0304
+   "mkt_weight": 0.0299
   },
   {
    "code": "8358",
@@ -803,17 +809,17 @@
    "code": "2618",
    "name": "長榮航",
    "n_etfs": 1,
-   "sum_active": 0.0128,
+   "sum_active": 0.0155,
    "sum_weight": 0.2,
    "funds": [
     {
      "etf": "00981A",
      "w": 0.2,
-     "aw": 0.0128
+     "aw": 0.0155
     }
    ],
    "rank": 42,
-   "mkt_weight": 0.1872
+   "mkt_weight": 0.1845
   },
   {
    "code": "2891",
@@ -825,11 +831,11 @@
     {
      "etf": "00981A",
      "w": 0.22,
-     "aw": -0.7309
+     "aw": -0.7188
     }
    ],
    "rank": 43,
-   "mkt_weight": 0.9509
+   "mkt_weight": 0.9388
   },
   {
    "code": "6515",
@@ -841,11 +847,11 @@
     {
      "etf": "00981A",
      "w": 0.09,
-     "aw": -0.0096
+     "aw": -0.0084
     }
    ],
    "rank": 44,
-   "mkt_weight": 0.0996
+   "mkt_weight": 0.0984
   },
   {
    "code": "2301",
@@ -857,11 +863,27 @@
     {
      "etf": "00981A",
      "w": 0.05,
-     "aw": -0.3244
+     "aw": -0.324
     }
    ],
    "rank": 45,
-   "mkt_weight": 0.3744
+   "mkt_weight": 0.374
+  },
+  {
+   "code": "2002",
+   "name": "中鋼",
+   "n_etfs": 1,
+   "sum_active": 0.0,
+   "sum_weight": 0.04,
+   "funds": [
+    {
+     "etf": "00981A",
+     "w": 0.04,
+     "aw": -0.1781
+    }
+   ],
+   "rank": 46,
+   "mkt_weight": 0.2181
   },
   {
    "code": "2313",
@@ -873,11 +895,11 @@
     {
      "etf": "00981A",
      "w": 0.04,
-     "aw": -0.1765
+     "aw": -0.1691
     }
    ],
-   "rank": 46,
-   "mkt_weight": 0.2165
+   "rank": 47,
+   "mkt_weight": 0.2091
   },
   {
    "code": "1590",
@@ -889,27 +911,11 @@
     {
      "etf": "00981A",
      "w": 0.03,
-     "aw": -0.1227
-    }
-   ],
-   "rank": 47,
-   "mkt_weight": 0.1527
-  },
-  {
-   "code": "2002",
-   "name": "中鋼",
-   "n_etfs": 1,
-   "sum_active": 0.0,
-   "sum_weight": 0.03,
-   "funds": [
-    {
-     "etf": "00981A",
-     "w": 0.03,
-     "aw": -0.1857
+     "aw": -0.1228
     }
    ],
    "rank": 48,
-   "mkt_weight": 0.2157
+   "mkt_weight": 0.1528
   },
   {
    "code": "4551",
@@ -921,11 +927,11 @@
     {
      "etf": "00981A",
      "w": 0.01,
-     "aw": -0.0017
+     "aw": -0.0016
     }
    ],
    "rank": 49,
-   "mkt_weight": 0.0117
+   "mkt_weight": 0.0116
   }
  ],
  "tiers": [
@@ -937,13 +943,13 @@
      "code": "2383",
      "name": "台光電子材料",
      "n_etfs": 4,
-     "sum_active": 23.6766
+     "sum_active": 23.6316
     },
     {
      "code": "3037",
      "name": "欣興電子",
      "n_etfs": 4,
-     "sum_active": 15.1652
+     "sum_active": 15.237
     },
     {
      "code": "2330",
@@ -961,13 +967,13 @@
      "code": "2383",
      "name": "台光電子材料",
      "n_etfs": 4,
-     "sum_active": 23.6766
+     "sum_active": 23.6316
     },
     {
      "code": "3037",
      "name": "欣興電子",
      "n_etfs": 4,
-     "sum_active": 15.1652
+     "sum_active": 15.237
     },
     {
      "code": "2330",
@@ -979,13 +985,13 @@
      "code": "2454",
      "name": "聯發科技",
      "n_etfs": 3,
-     "sum_active": 10.0279
+     "sum_active": 8.9828
     },
     {
      "code": "3711",
      "name": "日月光投資控股",
      "n_etfs": 3,
-     "sum_active": 8.0658
+     "sum_active": 8.0408
     }
    ]
   },
@@ -997,13 +1003,13 @@
      "code": "2383",
      "name": "台光電子材料",
      "n_etfs": 4,
-     "sum_active": 23.6766
+     "sum_active": 23.6316
     },
     {
      "code": "3037",
      "name": "欣興電子",
      "n_etfs": 4,
-     "sum_active": 15.1652
+     "sum_active": 15.237
     },
     {
      "code": "2330",
@@ -1015,67 +1021,67 @@
      "code": "2454",
      "name": "聯發科技",
      "n_etfs": 3,
-     "sum_active": 10.0279
+     "sum_active": 8.9828
     },
     {
      "code": "3711",
      "name": "日月光投資控股",
      "n_etfs": 3,
-     "sum_active": 8.0658
+     "sum_active": 8.0408
     },
     {
      "code": "3017",
      "name": "奇鋐",
      "n_etfs": 2,
-     "sum_active": 14.398
+     "sum_active": 14.2418
     },
     {
      "code": "2059",
      "name": "川湖科技",
      "n_etfs": 2,
-     "sum_active": 8.9008
+     "sum_active": 8.812
     },
     {
      "code": "1303",
      "name": "南亞塑膠工業",
      "n_etfs": 2,
-     "sum_active": 7.6358
+     "sum_active": 7.9254
+    },
+    {
+     "code": "2345",
+     "name": "智邦科技",
+     "n_etfs": 2,
+     "sum_active": 6.8684
     },
     {
      "code": "3653",
      "name": "健策精密工業",
      "n_etfs": 2,
-     "sum_active": 6.8346
+     "sum_active": 6.581
     },
     {
      "code": "3189",
      "name": "景碩",
      "n_etfs": 2,
-     "sum_active": 5.1622
+     "sum_active": 5.069
     },
     {
      "code": "2303",
      "name": "聯華電子",
      "n_etfs": 2,
-     "sum_active": 3.9494
-    },
-    {
-     "code": "6669",
-     "name": "緯穎科技服務",
-     "n_etfs": 2,
-     "sum_active": 2.4292
+     "sum_active": 3.9022
     },
     {
      "code": "2308",
      "name": "台達電子工業",
      "n_etfs": 2,
-     "sum_active": 1.7754
+     "sum_active": 1.752
     },
     {
      "code": "2317",
      "name": "鴻海精密工業",
      "n_etfs": 2,
-     "sum_active": 0.5675
+     "sum_active": 0.5639
     }
    ]
   }
@@ -1089,54 +1095,54 @@
   ],
   "raw": [
    [
-    45.95,
-    32.23,
-    17.28,
-    33.93
+    45.69,
+    31.79,
+    17.3,
+    33.78
    ],
    [
-    32.23,
-    94.67,
-    25.57,
-    50.4
+    31.79,
+    94.2,
+    27.62,
+    50.2
    ],
    [
-    17.28,
-    25.57,
-    40.93,
-    22.61
+    17.3,
+    27.62,
+    41.06,
+    22.64
    ],
    [
-    33.93,
-    50.4,
-    22.61,
-    74.21
+    33.78,
+    50.2,
+    22.64,
+    74.1
    ]
   ],
   "active": [
    [
-    21.62,
-    11.99,
-    4.92,
-    14.89
+    21.53,
+    11.77,
+    4.91,
+    14.84
    ],
    [
-    11.99,
-    59.73,
-    8.01,
-    25.78
+    11.77,
+    59.28,
+    9.96,
+    25.65
    ],
    [
-    4.92,
-    8.01,
-    23.07,
-    6.59
+    4.91,
+    9.96,
+    23.1,
+    6.57
    ],
    [
-    14.89,
-    25.78,
-    6.59,
-    47.32
+    14.84,
+    25.65,
+    6.57,
+    47.24
    ]
   ]
  }
