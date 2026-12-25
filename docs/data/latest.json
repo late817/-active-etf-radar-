@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 04:12",
+ "generated_at": "2026-12-26 04:04",
  "funds": [
   {
    "etf": "00980A",
@@ -593,138 +593,11 @@
    "etf": "00987A",
    "name": "主動台新臺灣優勢成長",
    "issuer": "台新投信",
-   "status": "stale",
-   "data_date": "2025-12-30",
-   "holdings": [
-    {
-     "code": "2383 TT",
-     "name": "台光電",
-     "shares": 38000.0,
-     "weight": 7.7026,
-     "cash_like": false
-    },
-    {
-     "code": "2330 TT",
-     "name": "台積電",
-     "shares": 54000.0,
-     "weight": 7.3149,
-     "cash_like": false
-    },
-    {
-     "code": "3017 TT",
-     "name": "奇鋐",
-     "shares": 52000.0,
-     "weight": 7.2145,
-     "cash_like": false
-    },
-    {
-     "code": "3443 TT",
-     "name": "創意",
-     "shares": 17000.0,
-     "weight": 6.7245,
-     "cash_like": false
-    },
-    {
-     "code": "2454 TT",
-     "name": "聯發科",
-     "shares": 27000.0,
-     "weight": 6.2168,
-     "cash_like": false
-    },
-    {
-     "code": "9933 TT",
-     "name": "中鼎",
-     "shares": 1488000.0,
-     "weight": 5.759,
-     "cash_like": false
-    },
-    {
-     "code": "3653 TT",
-     "name": "健策",
-     "shares": 18000.0,
-     "weight": 5.2899,
-     "cash_like": false
-    },
-    {
-     "code": "3491 TT",
-     "name": "昇達科",
-     "shares": 52000.0,
-     "weight": 5.202,
-     "cash_like": false
-    },
-    {
-     "code": "3264 TT",
-     "name": "欣銓",
-     "shares": 530000.0,
-     "weight": 4.8674,
-     "cash_like": false
-    },
-    {
-     "code": "6223 TT",
-     "name": "旺矽",
-     "shares": 21000.0,
-     "weight": 4.0914,
-     "cash_like": false
-    },
-    {
-     "code": "3037 TT",
-     "name": "欣興",
-     "shares": 116000.0,
-     "weight": 4.0482,
-     "cash_like": false
-    },
-    {
-     "code": "1303 TT",
-     "name": "南亞",
-     "shares": 317000.0,
-     "weight": 3.8158,
-     "cash_like": false
-    },
-    {
-     "code": "1815 TT",
-     "name": "富喬",
-     "shares": 580000.0,
-     "weight": 3.371,
-     "cash_like": false
-    },
-    {
-     "code": "8996 TT",
-     "name": "高力",
-     "shares": 43000.0,
-     "weight": 3.2015,
-     "cash_like": false
-    },
-    {
-     "code": "8358 TT",
-     "name": "金居",
-     "shares": 200000.0,
-     "weight": 2.8667,
-     "cash_like": false
-    },
-    {
-     "code": "3081 TT",
-     "name": "聯亞",
-     "shares": 29800.0,
-     "weight": 2.6293,
-     "cash_like": false
-    },
-    {
-     "code": "3105 TT",
-     "name": "穩懋",
-     "shares": 60000.0,
-     "weight": 2.0388,
-     "cash_like": false
-    },
-    {
-     "code": "2455 TT",
-     "name": "全新",
-     "shares": 115000.0,
-     "weight": 2.0104,
-     "cash_like": false
-    }
-   ],
+   "status": "error",
+   "data_date": null,
+   "holdings": [],
    "source_url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A",
-   "error": null
+   "error": "Error: Page.goto: net::ERR_TIMED_OUT at https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A\nCall log:\n  - navigating to \"https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A\", waiting until \"domcontentloaded\"\n"
   },
   {
    "etf": "00994A",

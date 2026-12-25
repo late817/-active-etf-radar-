@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25 04:12",
+ "run_at": "2026-12-26 04:04",
  "summary": "4/13 檔成功",
  "details": [
   {
@@ -77,11 +77,11 @@
   {
    "etf": "00987A",
    "issuer": "台新投信",
-   "status": "stale",
-   "data_date": "2025-12-30",
-   "count": 18,
+   "status": "error",
+   "data_date": null,
+   "count": 0,
    "url": "https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A",
-   "error": null
+   "error": "Error: Page.goto: net::ERR_TIMED_OUT at https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A\nCall log:\n  - navigating to \"https://www.tsit.com.tw/ETF/Home/ETFSeriesDetail/00987A\", waiting until \"domcontentloaded\"\n"
   },
   {
    "etf": "00994A",
