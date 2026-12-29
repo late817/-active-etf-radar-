@@ -10,36 +10,36 @@
    "code": "2383",
    "name": "台光電子材料",
    "rank": 1,
-   "n_etfs": 3,
-   "sum_active": 18.6358
-  },
-  {
-   "code": "3653",
-   "name": "健策精密工業",
-   "rank": 2,
-   "n_etfs": 3,
-   "sum_active": 12.5314
+   "n_etfs": 4,
+   "sum_active": 21.4792
   },
   {
    "code": "3037",
    "name": "欣興電子",
-   "rank": 3,
-   "n_etfs": 3,
-   "sum_active": 12.0861
-  },
-  {
-   "code": "2454",
-   "name": "聯發科技",
-   "rank": 4,
-   "n_etfs": 3,
-   "sum_active": 8.9986
+   "rank": 2,
+   "n_etfs": 4,
+   "sum_active": 14.8972
   },
   {
    "code": "2330",
    "name": "台灣積體電路製造",
+   "rank": 3,
+   "n_etfs": 4,
+   "sum_active": 0.0
+  },
+  {
+   "code": "3653",
+   "name": "健策精密工業",
+   "rank": 4,
+   "n_etfs": 3,
+   "sum_active": 12.7752
+  },
+  {
+   "code": "2059",
+   "name": "川湖科技",
    "rank": 5,
    "n_etfs": 3,
-   "sum_active": 0.0
+   "sum_active": 12.1763
   }
  ]
 }
