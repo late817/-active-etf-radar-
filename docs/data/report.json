@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-31 04:53",
+ "run_at": "2027-01-01 05:02",
  "summary": "3/13 檔成功",
  "details": [
   {
@@ -60,7 +60,7 @@
    "etf": "00991A",
    "issuer": "復華投信",
    "status": "ok",
-   "data_date": "2026-12-30",
+   "data_date": "2026-12-31",
    "count": 10,
    "url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23",
    "error": null
